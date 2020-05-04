@@ -3,7 +3,7 @@ This program requires FortressCraft Evolved to be install on your computer.
 
 1. Create a new world in FortressCraft Evolved and make a note of the name.
 
-2. [Download](../downloads) the latest version of Minecraft to FortressCraft and unzip it.
+2. [Download](https://github.com/APlusMalware/minecraft-to-fortresscraft/releases) the latest version of Minecraft to FortressCraft and unzip it.
 
 3. Run "MC to FCE.exe" and configure options as shown below.
 
